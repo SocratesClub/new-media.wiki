@@ -22,11 +22,11 @@ Welcome to the new-media wiki!
 
 朱江丽 
 
-- An Agenda in the interest of audiences Facing the challenges of intrusive media technologies
-- Audience in an age of Datafication Critical question for media research
-- Audience Reception Research in a Post-broadcasting Digital Age
-- How Shall We Measure Our ProgressOn Paradigms,Metaphors,and Meetings in Audience Research
-- The Double Hermeneutics of Audience Research
+- An Agenda in the interest of audiences Facing the challenges of intrusive media technologies https://doi.org/10.1177/1527476418759604
+- Audience in an age of Datafication: Critical question for media research https://doi.org/10.1177/1527476418811118
+- Audience Reception Research in a Post-broadcasting Digital Age https://doi.org/10.1177/1527476418811114
+- How Shall We Measure Our Progress On Paradigms, Metaphors, and Meetings in Audience Research https://doi.org/10.1177/1527476418813441
+- The Double Hermeneutics of Audience Research https://doi.org/10.1177/1527476418811103
 
 ## 理解数字时代的追星现象
 
