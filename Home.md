@@ -32,7 +32,7 @@ Welcome to the new-media wiki!
 
 马志浩 
 
-- Hartmann, T. 2016. “Parasocial Interaction, Parasocial Relationships, and Well-Being.” In The Routledge Handbook of Media Use and Well-Being: International Perspective on Theory and Research on Positive Media Effects, eds. L. Reinecke and M. B. Oliver. New York, NY: Routledge, 131–44.
+- Hartmann, T. 2016. “Parasocial Interaction, Parasocial Relationships, and Well-Being.” In The Routledge Handbook of Media Use and Well-Being: International Perspective on Theory and Research on Positive Media Effects, eds. L. Reinecke and M. B. Oliver. New York, NY: Routledge, 131–44. [PDF](https://www.researchgate.net/publication/321586609_Parasocial_Interaction_Parasocial_Relationships_and_Well-Being?enrichId=rgreq-eef406d94c2465ae4a9431d0bbe6ea68-XXX&enrichSource=Y292ZXJQYWdlOzMyMTU4NjYwOTtBUzo1Njg1NTI0MDM4MTY0NDhAMTUxMjU2NDg2NDcwNw%3D%3D&el=1_x_3&_esc=publicationCoverPdf)
 - Lopes, Paul. 2006. “Culture and Stigma: Popular Culture and the Case of Comic Books.” Sociological Forum 21(3): 387–414. http://doi.wiley.com/10.1007/s11206-006-9022-6.
 - Plante, Courtney N. et al. 2015. “‘More than Skin-Deep’: Biological Essentialism in Response to a Distinctiveness Threat in a Stigmatized Fan Community.” British Journal of Social Psychology 54(2): 359–70.http://doi.wiley.com/10.1111/bjso.12079.
 - Wallace, Julian. 2018. “Modelling Contemporary Gatekeeping.” Digital Journalism 6(3): 274–93. http://doi.org/10.1080/21670811.2017.1343648.
