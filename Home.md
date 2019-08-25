@@ -8,7 +8,7 @@ Welcome to the new-media wiki!
 - 孙玮. 微信：中国人的"在世存有”[J]. 学术月刊，2015(12)：5-18.
 - 彭兰. 自拍：一种纠结的自我技术[J]. 新闻大学，2018(10): 45-55.
 
-## Capture and Content Analysis of Large Data Sets from Social Media 
+## 新媒体大规模数据的获取与分析 
 
 纪娇娇
 
