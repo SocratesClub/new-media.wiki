@@ -44,3 +44,14 @@ Welcome to the new-media wiki!
 - Plante, Courtney N. et al. 2015. “‘More than Skin-Deep’: Biological Essentialism in Response to a Distinctiveness Threat in a Stigmatized Fan Community.” British Journal of Social Psychology 54(2): 359–70.http://doi.wiley.com/10.1111/bjso.12079.
 - Wallace, Julian. 2018. “Modelling Contemporary Gatekeeping.” Digital Journalism 6(3): 274–93. http://doi.org/10.1080/21670811.2017.1343648.
 
+## 新媒体传播网络上的交互关系预测
+
+尚可可
+
+- *必读*
+    -  Limitation of degree information for analyzing the interaction evolution in online social networks
+    - Link prediction for tree-like networks. Chaos 29, 061103 (2019) https://doi.org/10.1063/1.5107440
+- *选读*
+    - The role of direct links for link prediction in evolving networks. EPL, 2017
+    - Link Prediction in Complex Networks: A Survey. 
+    - 复杂网络链路预测.2010. 第39卷 第5期 电子科技大学学报 Vol.39 No.5
