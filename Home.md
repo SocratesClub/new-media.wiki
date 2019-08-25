@@ -27,3 +27,13 @@ Welcome to the new-media wiki!
 - Audience Reception Research in a Post-broadcasting Digital Age
 - How Shall We Measure Our ProgressOn Paradigms,Metaphors,and Meetings in Audience Research
 - The Double Hermeneutics of Audience Research
+
+## 理解数字时代的追星现象
+
+马志浩 
+
+- Hartmann, T. 2016. “Parasocial Interaction, Parasocial Relationships, and Well-Being.” In The Routledge Handbook of Media Use and Well-Being: International Perspective on Theory and Research on Positive Media Effects, eds. L. Reinecke and M. B. Oliver. New York, NY: Routledge, 131–44.
+- Lopes, Paul. 2006. “Culture and Stigma: Popular Culture and the Case of Comic Books.” Sociological Forum 21(3): 387–414. http://doi.wiley.com/10.1007/s11206-006-9022-6.
+- Plante, Courtney N. et al. 2015. “‘More than Skin-Deep’: Biological Essentialism in Response to a Distinctiveness Threat in a Stigmatized Fan Community.” British Journal of Social Psychology 54(2): 359–70.http://doi.wiley.com/10.1111/bjso.12079.
+- Wallace, Julian. 2018. “Modelling Contemporary Gatekeeping.” Digital Journalism 6(3): 274–93. http://doi.org/10.1080/21670811.2017.1343648.
+
