@@ -15,6 +15,25 @@ Welcome to the new-media wiki!
 - 孙玮. 微信：中国人的"在世存有”[J]. 学术月刊，2015(12)：5-18.
 - 彭兰. 自拍：一种纠结的自我技术[J]. 新闻大学，2018(10): 45-55.
 
+## 理解“新”媒体变迁与变革（2009—2019）
+
+姜海
+
+参考文献：
+
+1. ①：Reuben Rose-Redwood.Transitions and new horizons.Dialogues in Human Geography, Vol. 9, 2. pp.127-128, July01,2019.
+1. ②：Janice Denehy.Transitions: A New Look for the Journal.The Journal of School Nursing, Vol. 16, 3. pp.9-10, August01,2000.
+1. ③：SONIA LIVINGSTONE.New Media, New Audiences?New Media, Vol. 1, 1. pp.59-66 .
+1. ④：Marina U. Bers.New Media for New Organs：A Virtual Community for Pediatric Post-Transplant Patients.Convergence, Vol. 15, 4. pp.462-469 .
+1. ⑤：Anthony Moretti.New Media for a New China.Electronic News, Vol. 5, 2. pp.141-143, June01,2011.
+1. ⑥：John McMullan.A new understanding of ‘New Media’.Convergence: The International Journal of Research into New Media Technologies .
+1. ⑦：Aphra Kerr,  Julian Kücklich,  Pat Brereton.New media – new pleasures?International Journal of Cultural Studies, Vol. 9, 1. pp.63-82 .
+
+课堂中将会重点讨论四种“新媒体”：
+二维码、数字化货币、虚拟现实技术、可视化
+相关中文文献请学生自行准备。
+
+
 ## 新媒体大规模数据的获取与分析 
 
 纪娇娇
