@@ -54,7 +54,16 @@ Welcome to the new-media wiki!
 - Plante, Courtney N. et al. 2015. “‘More than Skin-Deep’: Biological Essentialism in Response to a Distinctiveness Threat in a Stigmatized Fan Community.” British Journal of Social Psychology 54(2): 359–70.http://doi.wiley.com/10.1111/bjso.12079.
 - Wallace, Julian. 2018. “Modelling Contemporary Gatekeeping.” Digital Journalism 6(3): 274–93. http://doi.org/10.1080/21670811.2017.1343648.
 
-## 课程：媒介融合
+## 新媒体、假新闻和公共生活
+
+郑佳雯
+
+1. Bolsover, G., & Howard, P. (2018). Chinese computational propaganda: automation, algorithms and the manipulation of information about Chinese politics on Twitter and Weibo. Information, Communication & Society, 1-18.
+1. Kahne, J., & Bowyer, B. (2017). Educating for democracy in a partisan age: Confronting the challenges of motivated reasoning and misinformation. American Educational Research Journal, 54(1), 3-34.
+1. Kuklinski, J. H., Quirk, P. J., Jerit, J., Schwieder, D., & Rich, R. F. (2000). Misinformation and the currency of democratic citizenship. Journal of Politics, 62(3), 790-816.
+1. Mourão, R. R., & Robertson, C. T. (2019). Fake News as Discursive Integration: An Analysis of Sites That Publish False, Misleading, Hyperpartisan and Sensational Information. Journalism Studies, 1-19.
+
+## 新媒体与媒介融合
 
 赵梦溪
 
@@ -64,7 +73,7 @@ Welcome to the new-media wiki!
 1. ②朱鸿军. 走出结构性困境:媒体融合深层次路径探寻的一种思路[J]. 新闻记者, 2019, 433(03).
 1. ③黄金. 媒介融合的动因模式[M]. 中国书籍出版社, 2011.（第二、三章，读秀有电子资源）
 
-## 新媒体大规模数据的获取与分析 
+## 新媒体上的大规模数据的获取与分析 
 
 纪娇娇
 
