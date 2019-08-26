@@ -60,7 +60,7 @@ Welcome to the new-media wiki!
 
 文献：
 
-1. ①Rich Gordon(2003), The Meanings and Implication of Convergence, in K. Kawamoto, ed., Digital Journalism: Emerging Media and the Changing Horizons of Journalism, New York: Rowman & Littlefield.（附pdf）
+1. ①Rich Gordon(2003), The Meanings and Implication of Convergence, in K. Kawamoto, ed., Digital Journalism: Emerging Media and the Changing Horizons of Journalism, New York: Rowman & Littlefield.（[pdf](https://github.com/computational-class/new-media/blob/master/Gordon2013.pdf)）
 1. ②朱鸿军. 走出结构性困境:媒体融合深层次路径探寻的一种思路[J]. 新闻记者, 2019, 433(03).
 1. ③黄金. 媒介融合的动因模式[M]. 中国书籍出版社, 2011.（第二、三章，读秀有电子资源）
 
