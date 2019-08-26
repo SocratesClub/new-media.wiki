@@ -54,6 +54,16 @@ Welcome to the new-media wiki!
 - Plante, Courtney N. et al. 2015. “‘More than Skin-Deep’: Biological Essentialism in Response to a Distinctiveness Threat in a Stigmatized Fan Community.” British Journal of Social Psychology 54(2): 359–70.http://doi.wiley.com/10.1111/bjso.12079.
 - Wallace, Julian. 2018. “Modelling Contemporary Gatekeeping.” Digital Journalism 6(3): 274–93. http://doi.org/10.1080/21670811.2017.1343648.
 
+## 课程：媒介融合
+
+赵梦溪
+
+文献：
+
+1. ①Rich Gordon(2003), The Meanings and Implication of Convergence, in K. Kawamoto, ed., Digital Journalism: Emerging Media and the Changing Horizons of Journalism, New York: Rowman & Littlefield.（附pdf）
+1. ②朱鸿军. 走出结构性困境:媒体融合深层次路径探寻的一种思路[J]. 新闻记者, 2019, 433(03).
+1. ③黄金. 媒介融合的动因模式[M]. 中国书籍出版社, 2011.（第二、三章，读秀有电子资源）
+
 ## 新媒体大规模数据的获取与分析 
 
 纪娇娇
