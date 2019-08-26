@@ -34,15 +34,6 @@ Welcome to the new-media wiki!
 相关中文文献请学生自行准备。
 
 
-## 新媒体大规模数据的获取与分析 
-
-纪娇娇
-
-- 1. Ruths, D., & Pfeffer, J. (2014). Social media for large studies of behavior. Science, 346(6213), 1063-1064.
-- 2. Hurwitz, L. B., Alvarez, A. L., Lauricella, A. R., Rousse, T. H., Montague, H., & Wartella, E. (2018). Content analysis across new media platforms: Methodological considerations for capturing media-rich data. New Media & Society, 20(2), 532-548.
-- 3. Olteanu, A., Castillo, C., Diaz, F., & Kiciman, E. (2019). Social data: Biases, methodological pitfalls, and ethical boundaries. Frontiers in Big Data, 2, 13.
-- 4. Ludwig, S., Van Laer, T., De Ruyter, K., & Friedman, M. (2016). Untangling a web of lies: Exploring automated detection of deception in computer-mediated communication. Journal of Management Information Systems, 33(2), 511-541.
-- 5. Park, M., Sun, Y., & McLaughlin, M. L. (2017). Social media propagation of content promoting risky health behavior. Cyberpsychology, Behavior, and Social Networking, 20(5), 278-285.
 
 ## 新媒体用户研究: 议题与方向
 
@@ -62,6 +53,16 @@ Welcome to the new-media wiki!
 - Lopes, Paul. 2006. “Culture and Stigma: Popular Culture and the Case of Comic Books.” Sociological Forum 21(3): 387–414. http://doi.wiley.com/10.1007/s11206-006-9022-6.
 - Plante, Courtney N. et al. 2015. “‘More than Skin-Deep’: Biological Essentialism in Response to a Distinctiveness Threat in a Stigmatized Fan Community.” British Journal of Social Psychology 54(2): 359–70.http://doi.wiley.com/10.1111/bjso.12079.
 - Wallace, Julian. 2018. “Modelling Contemporary Gatekeeping.” Digital Journalism 6(3): 274–93. http://doi.org/10.1080/21670811.2017.1343648.
+
+## 新媒体大规模数据的获取与分析 
+
+纪娇娇
+
+- 1. Ruths, D., & Pfeffer, J. (2014). Social media for large studies of behavior. Science, 346(6213), 1063-1064.
+- 2. Hurwitz, L. B., Alvarez, A. L., Lauricella, A. R., Rousse, T. H., Montague, H., & Wartella, E. (2018). Content analysis across new media platforms: Methodological considerations for capturing media-rich data. New Media & Society, 20(2), 532-548.
+- 3. Olteanu, A., Castillo, C., Diaz, F., & Kiciman, E. (2019). Social data: Biases, methodological pitfalls, and ethical boundaries. Frontiers in Big Data, 2, 13.
+- 4. Ludwig, S., Van Laer, T., De Ruyter, K., & Friedman, M. (2016). Untangling a web of lies: Exploring automated detection of deception in computer-mediated communication. Journal of Management Information Systems, 33(2), 511-541.
+- 5. Park, M., Sun, Y., & McLaughlin, M. L. (2017). Social media propagation of content promoting risky health behavior. Cyberpsychology, Behavior, and Social Networking, 20(5), 278-285.
 
 ## 新媒体传播网络上的交互关系预测
 
